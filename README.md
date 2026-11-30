@@ -1,10 +1,12 @@
-# Cebichería María Pastor — Plataforma Web Oficial & Carta Digital
+# María Pastor — Prototipo de carta digital
 
 [![Astro](https://img.shields.io/badge/Astro-v5.x-ff5d01?logo=astro&logoColor=white)](https://astro.build/)
 [![Sanity CMS](https://img.shields.io/badge/Sanity-v3.x-red?logo=sanity&logoColor=white)](https://www.sanity.io/)
 [![TailwindCSS](https://img.shields.io/badge/TailwindCSS-v3.x-38bdf8?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-Plataforma web de última generación para **Cebichería María Pastor**, diseñada para ofrecer una experiencia gastronómica digital rápida, elegante e interactiva. Cuenta con una landing page de alto impacto, carta digital interactiva con carrito de compras, gestión de contenido Headless con Sanity CMS y un sistema seguro de pedidos por WhatsApp con validación de precios en servidor. Este es un proyecto personal desarrollado con fines educativos.
+Proyecto personal basado en la carta de **Cebichería María Pastor**, creado como propuesta comercial de un sitio con carta digital. La demostración incluye catálogo gestionado con Sanity CMS, carrito persistente y selección de sede para el flujo de pedidos.
+
+[Ver la carta del prototipo](https://landing-maria-pastor.vercel.app/carta)
 
 ---
 
@@ -75,7 +77,7 @@ Para prevenir manipulación de precios desde las herramientas de desarrollo del 
    ```json
    {
      "cliente": "Nombre Cliente",
-     "celular": "989752595",
+     "celular": "<telefono_de_prueba>",
      "sede": "Jesus Maria",
      "items": [
        { "name": "Trilogía De Leches", "quantity": 2 }
